@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <%- include("constants/head", { scripts: ["/scripts/index.js"] }) %>
+  <body>
+    <%- include("constants/header") %>
+    <main>
+      <section aria-labelledby="centers-heading">
+        <h2 class="title">Centers</h2>
+        <div class="center" >
+          <button type="button" class="btn btn-main" id="add-center-btn">Add Center</button>
+          <button type="button" class="btn btn-main" id="remove-center-btn">Remove Center</button>
+        </div>
+        <% if (centers && centers.length > 0) { %>
+          <div class="list">
+            <% centers.forEach((center) => { %>
+              <div class="btn-wrapper">
+                <button
+                  type="button"
+                  class="btn btn-secondary"
+                  data-center="<%= center %>"
+                  onclick="window.location.href='/center/<%= encodeURIComponent(center) %>'"
+                >
+                  <%_ %><%= center %><%_ %>
+                </button>
+                <context-menu>
+                  <button class="remove">Remove</button>
+                </context-menu>
+              </div>
+            <% }) %>
+          </div>
+        <% } else { %>
+          <div class="center">
+            <p id="empty-centers-msg">No centers found.</p>
+          </div>
+        <% } %>
+      </section>
+    </main>
+    <%- include("constants/footer") %>
+  </body>
+</html>

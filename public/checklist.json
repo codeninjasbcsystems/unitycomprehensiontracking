@@ -1,0 +1,268 @@
+{
+  "bronze": [
+    {
+      "text": "GameObject",
+      "points": 5,
+      "id": 0
+    },
+    {
+      "text": "Component",
+      "points": 5,
+      "id": 1
+    },
+    {
+      "text": "Variables and data types (int, float, bool, string)",
+      "points": 5,
+      "id": 2
+    },
+    {
+      "text": "Transform (position, rotation, scale)",
+      "points": 5,
+      "id": 3
+    },
+    {
+      "text": "Scene",
+      "points": 5,
+      "id": 4
+    },
+    {
+      "text": "Sprite",
+      "points": 5,
+      "id": 5
+    },
+    {
+      "text": "Prefab",
+      "points": 5,
+      "id": 6
+    },
+    {
+      "text": "Tag",
+      "points": 5,
+      "id": 7
+    },
+    {
+      "text": "Texture",
+      "points": 5,
+      "id": 8
+    },
+    {
+      "text": "Material",
+      "points": 5,
+      "id": 9
+    },
+    {
+      "text": "Asset and Asset Package",
+      "points": 5,
+      "id": 10
+    },
+    {
+      "text": "Unity editor panels (Inspector, Hierarchy, Project, Scene view)",
+      "points": 5,
+      "id": 11
+    },
+    {
+      "text": "Collider (Box, Sphere, Capsule)",
+      "points": 8,
+      "id": 12
+    },
+    {
+      "text": "Rigidbody",
+      "points": 8,
+      "id": 13
+    },
+    {
+      "text": "Physics (gravity and collisions)",
+      "points": 8,
+      "id": 14
+    },
+    {
+      "text": "Function",
+      "points": 8,
+      "id": 15
+    },
+    {
+      "text": "MonoBehaviour lifecycle (Start, Update, Awake, FixedUpdate)",
+      "points": 8,
+      "id": 16
+    },
+    {
+      "text": "Instantiate (spawning prefabs at runtime)",
+      "points": 8,
+      "id": 17
+    },
+    {
+      "text": "Cinemachine",
+      "points": 8,
+      "id": 18
+    },
+    {
+      "text": "Particle System",
+      "points": 8,
+      "id": 19
+    },
+    {
+      "text": "Animation and Keyframes",
+      "points": 8,
+      "id": 20
+    },
+    {
+      "text": "Invoke and InvokeRepeating",
+      "points": 8,
+      "id": 21
+    },
+    {
+      "text": "Input Manager and input keys",
+      "points": 8,
+      "id": 22
+    },
+    {
+      "text": "Canvas and UI Text",
+      "points": 8,
+      "id": 23
+    },
+    {
+      "text": "Camera (perspective vs orthographic)",
+      "points": 8,
+      "id": 24
+    },
+    {
+      "text": "Mesh and Mesh Renderer",
+      "points": 8,
+      "id": 25
+    },
+    {
+      "text": "Vectors (direction and magnitude)",
+      "points": 10,
+      "id": 26
+    },
+    {
+      "text": "Interpolation",
+      "points": 10,
+      "id": 27
+    },
+    {
+      "text": "Layers and Layer Masks",
+      "points": 10,
+      "id": 28
+    }
+  ],
+  "silver": [
+    {
+      "text": "Build Settings",
+      "points": 5,
+      "id": 29
+    },
+    {
+      "text": "CompareTag (tag based collisions)",
+      "points": 5,
+      "id": 30
+    },
+    {
+      "text": "Translate function (moving objects in code)",
+      "points": 8,
+      "id": 31
+    },
+    {
+      "text": "Forces on Rigidbodies (AddForce)",
+      "points": 8,
+      "id": 32
+    },
+    {
+      "text": "Triggers (vs solid colliders)",
+      "points": 8,
+      "id": 33
+    },
+    {
+      "text": "PlayerPrefs (saving simple data)",
+      "points": 8,
+      "id": 34
+    },
+    {
+      "text": "Normalizing movement and projectile speed",
+      "points": 8,
+      "id": 35
+    },
+    {
+      "text": "UI images and layout",
+      "points": 8,
+      "id": 36
+    },
+    {
+      "text": "Raycasts (for example, ground checks)",
+      "points": 10,
+      "id": 37
+    },
+    {
+      "text": "Animation State Machine",
+      "points": 10,
+      "id": 38
+    },
+    {
+      "text": "NavMesh and Navigation",
+      "points": 10,
+      "id": 39
+    },
+    {
+      "text": "Scene Management (loading scenes by name)",
+      "points": 10,
+      "id": 40
+    }
+  ],
+  "platinum": [
+    {
+      "text": "Vertex tool",
+      "points": 5,
+      "id": 41
+    },
+    {
+      "text": "Terrain tool",
+      "points": 5,
+      "id": 42
+    },
+    {
+      "text": "For loops",
+      "points": 8,
+      "id": 43
+    },
+    {
+      "text": "Lists",
+      "points": 8,
+      "id": 44
+    },
+    {
+      "text": "Arrays",
+      "points": 8,
+      "id": 45
+    },
+    {
+      "text": "Mouse input",
+      "points": 8,
+      "id": 46
+    },
+    {
+      "text": "GameObject.Find (finding objects by name)",
+      "points": 8,
+      "id": 47
+    },
+    {
+      "text": "Plane objects and textured environments",
+      "points": 8,
+      "id": 48
+    },
+    {
+      "text": "Updating UI dynamically through scripts",
+      "points": 10,
+      "id": 49
+    },
+    {
+      "text": "Advanced particle control (start and stop with Invoke)",
+      "points": 10,
+      "id": 50
+    },
+    {
+      "text": "Procedural instantiation with loops (spawning many objects)",
+      "points": 10,
+      "id": 51
+    }
+  ]
+}

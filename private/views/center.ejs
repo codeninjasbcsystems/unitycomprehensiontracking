@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <%- include("constants/head", {
+    title: name,
+    scripts: ["/scripts/center.js"]
+  }) %>
+  <body data-center="<%= name %>"></body>
+    <%- include("constants/header") %>
+    <main>
+      <section aria-labelledby="ninjas-heading">
+        <h2 id="ninjas-heading" class="title"><%= name %> Unity Ninjas</h2>
+        <div class="center">
+          <button type="button" class="btn btn-main" id="add-ninja-btn">Add Ninja</button>
+          <button type="button" class="btn btn-main" id="remove-ninja-btn">Remove Ninja</button>
+        </div>
+        <% if (ninjas && ninjas.length > 0) { %>
+          <div class="list">
+            <% ninjas.forEach((ninja) => { %>
+              <div class="btn-wrapper">
+                <button
+                  type="button"
+                  class="btn btn-secondary"
+                  data-ninja-id="<%= ninja.id %>"
+                  data-ninja-name="<%= ninja.name %>"
+                  onclick="window.location.href='/progress/<%= encodeURIComponent(name) %>/<%= encodeURIComponent(ninja.id) %>'"
+                >
+                  <%_ %><%= ninja.name %><%_ %>
+                </button>
+                <context-menu>
+                  <button class="remove">Remove</button>
+                </context-menu>
+              </div>
+            <% }) %>
+          </div>
+        <% } else { %>
+          <div class="center">
+            <p id="empty-ninjas-msg">No ninjas found.</p>
+          </div>
+        <% } %>
+      </section>
+    </main>
+    <%- include("constants/footer") %>
+  </body>
+</html>

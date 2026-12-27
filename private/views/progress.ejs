@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <%- include("constants/head", {
+    title: name,
+    styles: ["/css/progress.css"],
+    scripts: ["/scripts/progress.js"]
+  }) %>
+  <body
+    data-center="<%= centerName %>"
+    data-ninja-id="<%= ninjaId %>"
+    data-name="<%= name %>"
+    data-checks="<%= progress %>"
+    data-previous-checks="<%= previousChecks %>"
+  >
+    <%- include("constants/header") %>
+    <main>
+      <section aria-labelledby="progress-heading">
+        <div class="ninja-header">
+          <label class="sr-only">
+            <span>Ninja Name: </span>
+            <input
+              type="text"
+              id="ninja-name-input"
+              class="title-input"
+              value="<%= name %>"
+              placeholder="First Last"
+            />
+          </label>
+        </div>
+        <div class="ninja-header">
+          <span id="last-updated-label" class="meta-label">
+            Last Updated: <%= lastUpdate || "Never" %>
+          </span>
+        </div>
+        <div class="center">
+          <span>Belt Select</span>
+        </div>
+        <div class="center belt-selector" role="group" aria-label="Belt level">
+          <button type="button" class="btn btn-secondary active" data-belt="bronze">Bronze</button>
+          <button type="button" class="btn btn-secondary" data-belt="silver">Silver</button>
+          <button type="button" class="btn btn-secondary" data-belt="platinum">Platinum</button>
+        </div>
+        <div class="points-summary">
+          <div class="points-card">
+            <span>Points This Session:</span>
+            <strong id="points-session"></strong>
+          </div>
+          <div class="points-card">
+            <span>Points Earned:</span>
+            <strong id="points-earned"></strong> / <span id="points-available"></span>
+          </div>
+        </div>
+        <div id="checklist-container" class="list">
+          <!-- Hidden template item for /scripts/progress.js to clone -->
+          <div class="check-item" id="check-item-template" style="display: none">
+            <span class="check-label"></span>
+            <span class="check-points"></span>
+            <div class="checkbox-div">
+              <input type="checkbox" class="check-box" />
+            </div>
+          </div>
+        </div>
+        <div class="center">
+          <button type="button" class="btn btn-main" id="post-update-btn">
+            Update Progress
+          </button>
+        </div>
+      </section>
+    </main>
+    <%- include("constants/footer") %>
+  </body>
+</html>

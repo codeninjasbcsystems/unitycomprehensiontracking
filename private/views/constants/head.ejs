@@ -1,0 +1,19 @@
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= typeof title !== "undefined" && title ? `${title} | ` : "" %>Unity Comprehension Tracker</title>
+  <link rel="icon" type="image/png" href="/img/logo-outline.png" />
+  <link rel="stylesheet" href="/css/main.css" />
+  <script src="https://cdn.jsdelivr.net/gh/SharkPool-SP/native-ui-kit/context-menu.js"></script>
+
+  <% if (typeof styles !== "undefined" && Array.isArray(styles)) { %>
+    <% styles.forEach((href) => { %>
+      <link rel="stylesheet" href="<%= href %>" />
+    <% }) %>
+  <% } %>
+  <% if (typeof scripts !== "undefined" && Array.isArray(scripts)) { %>
+    <% scripts.forEach((src) => { %>
+      <script type="module" src="<%= src %>"></script>
+    <% }) %>
+  <% } %>
+</head>

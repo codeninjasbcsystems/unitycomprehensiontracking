@@ -1,0 +1,27 @@
+{
+  "name": "Unity Comprehension Tracking",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codeninjasbcsystems/unitycomprehensiontracking.git"
+  },
+  "keywords": [],
+  "author": "Code Ninjas BC Systems",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/codeninjasbcsystems/unitycomprehensiontracking/issues"
+  },
+  "homepage": "https://github.com/codeninjasbcsystems/unitycomprehensiontracking#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "uuid-by-string": "^4.1.0"
+  }
+}

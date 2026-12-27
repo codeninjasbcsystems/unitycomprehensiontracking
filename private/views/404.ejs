@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <%- include("constants/head") %>
+  <body>
+    <%- include("constants/header") %>
+    <main>
+      <section aria-labelledby="error-heading">
+        <h2 class="title">404 - Page Not Found</h2>
+        <div class="center">
+          <p>The page or center you are looking for does not exist.</p>
+        </div>
+        <div class="center">
+          <button
+            type="button"
+            class="btn btn-main"
+            onclick="window.location.href = '/'"
+          >
+            Return Home
+          </button>
+        </div>
+      </section>
+    </main>
+    <%- include("constants/footer") %>
+  </body>
+</html>

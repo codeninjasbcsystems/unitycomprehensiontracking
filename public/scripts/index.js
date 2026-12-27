@@ -28,6 +28,7 @@ const updateCenterList = async function (name, isCreating) {
 
 const addCenterHandler = (event) => {
   event.stopPropagation();
+  event.target.setAttribute("disabled", true);
 
   const center = prompt("Enter the new Center's initials (CNXX):");
   if (center) updateCenterList(center, true);
@@ -35,6 +36,7 @@ const addCenterHandler = (event) => {
 
 const removeCenterHandler = (event) => {
   event.stopPropagation();
+  event.target.setAttribute("disabled", true);
 
   const center = prompt("Enter the initials of the Center to delete (CNXX):");
   if (center) updateCenterList(center, false);

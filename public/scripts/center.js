@@ -31,6 +31,7 @@ const updateNinjaList = async function (name, isCreating) {
 
 const addNinjaHandler = (event) => {
   event.stopPropagation();
+  event.target.setAttribute("disabled", true);
 
   const name = prompt("Enter the new ninja's full name:");
   if (!name) return;
@@ -45,6 +46,7 @@ const addNinjaHandler = (event) => {
 
 const removeNinjaHandler = (event) => {
   event.stopPropagation();
+  event.target.setAttribute("disabled", true);
 
   const name = prompt("Enter the full name of the ninja to delete:");
   if (name) updateNinjaList(name, false);

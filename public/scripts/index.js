@@ -3,7 +3,17 @@
  * @description Enables functionality for the landing page.
  */
 
-const updateCenterList = async function (name, isCreating) {
+const enable = (node) => {
+  node.removeAttribute("disabled");
+};
+
+const disable = (node) => {
+  node.setAttribute("disabled", true);
+};
+
+const updateCenterList = async function (name, isCreating, node) {
+  disable(node);
+
   const response = await fetch("./api/update-center", {
     method: "POST",
     headers: {
@@ -16,6 +26,7 @@ const updateCenterList = async function (name, isCreating) {
   });
 
   if (!response.ok) {
+    enable(node);
     alert("Failed to update the center list");
     return;
   }
@@ -23,28 +34,29 @@ const updateCenterList = async function (name, isCreating) {
   const data = await response.json();
   if (data.success) {
     window.location.reload();
+    return;
   }
+
+  enable(node);
 };
 
 const addCenterHandler = (event) => {
   event.stopPropagation();
-  event.target.setAttribute("disabled", true);
 
   const center = prompt("Enter the new Center's initials (CNXX):");
-  if (center) updateCenterList(center, true);
+  if (center) updateCenterList(center, true, event.target);
 };
 
 const removeCenterHandler = (event) => {
   event.stopPropagation();
-  event.target.setAttribute("disabled", true);
 
   const center = prompt("Enter the initials of the Center to delete (CNXX):");
-  if (center) updateCenterList(center, false);
+  if (center) updateCenterList(center, false, event.target);
 };
 
 const removeCtxMenuHandler = (event) => {
   const textNode = event.target.parentNode.parentNode.querySelector("button");
-  updateCenterList(textNode.textContent, false);
+  updateCenterList(textNode.textContent, false, event.target);
 };
 
 const addCenterBtn = document.getElementById("add-center-btn");

@@ -5,7 +5,17 @@
 
 const centerName = document.body.dataset.center;
 
-const updateNinjaList = async function (name, isCreating) {
+const enable = (node) => {
+  node.removeAttribute("disabled");
+};
+
+const disable = (node) => {
+  node.setAttribute("disabled", true);
+};
+
+const updateNinjaList = async function (name, isCreating, node) {
+  disable(node);
+
   const response = await fetch("../api/update-ninjas", {
     method: "POST",
     headers: {
@@ -19,6 +29,7 @@ const updateNinjaList = async function (name, isCreating) {
   });
 
   if (!response.ok) {
+    enable(node);
     alert("Failed to update the ninja list");
     return;
   }
@@ -26,12 +37,14 @@ const updateNinjaList = async function (name, isCreating) {
   const data = await response.json();
   if (data.success) {
     window.location.reload();
+    return;
   }
+
+  enable(node);
 };
 
 const addNinjaHandler = (event) => {
   event.stopPropagation();
-  event.target.setAttribute("disabled", true);
 
   const name = prompt("Enter the new ninja's full name:");
   if (!name) return;
@@ -41,21 +54,20 @@ const addNinjaHandler = (event) => {
     return;
   }
 
-  updateNinjaList(name, true);
+  updateNinjaList(name, true, event.target);
 };
 
 const removeNinjaHandler = (event) => {
   event.stopPropagation();
-  event.target.setAttribute("disabled", true);
 
   const name = prompt("Enter the full name of the ninja to delete:");
-  if (name) updateNinjaList(name, false);
+  if (name) updateNinjaList(name, false, event.target);
 };
 
 const removeCtxMenuHandler = (event) => {
   const textNode = event.target.parentNode.parentNode.querySelector("button");
 
-  updateNinjaList(textNode.textContent, false);
+  updateNinjaList(textNode.textContent, false, event.target);
 };
 
 const addNinjaBtn = document.getElementById("add-ninja-btn");

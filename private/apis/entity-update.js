@@ -14,7 +14,7 @@ const {
   deleteFile,
 } = require(LOCAL_ENV
   ? "../interaction/local-env.js"
-  : "../interaction/remote-env.js",
+  : "../interaction/prod-env.js",
 );
 
 /**

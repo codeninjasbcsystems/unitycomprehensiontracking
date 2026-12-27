@@ -6,7 +6,7 @@
 const { LOCAL_ENV } = require("../constants.js");
 const { reqPathExists, reqFileExists } = require("../utils.js");
 const { getDirectoryList, getFile } = require(
-  LOCAL_ENV ? "../interaction/local-env.js" : "../interaction/remote-env.js",
+  LOCAL_ENV ? "../interaction/local-env.js" : "../interaction/prod-env.js",
 );
 
 /**

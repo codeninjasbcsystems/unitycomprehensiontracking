@@ -48,6 +48,7 @@ input[type="text"]:focus {
   width: 100%;
   display: flex;
   padding: 10px 20px;
+  align-items: center;
 }
 .check-item .check-label {
   width: 90%;
@@ -102,5 +103,73 @@ input[type="text"]:focus {
   }
   100% {
     --num: var(--target, 0);
+  }
+}
+
+/* Responsive UI */
+@media (max-width: 1024px) {
+  #checklist-container {
+    max-height: 28vh;
+  }
+}
+
+@media (max-width: 750px) {
+  .check-label {
+    font-size: clamp(0.75rem, 0.5rem + 1vw, 1rem);
+    width: 80% !important;
+  }
+  .check-points {
+    width: 10% !important;
+  }
+  .checkbox-div {
+    width: 10% !important;
+  }
+  .checkbox-div input {
+    transform: scale(1.5) !important;
+  }
+}
+
+@media (max-width: 500px) {
+  .belt-selector {
+    gap: 0px;
+  }
+  .belt-selector .btn {
+    border-radius: 0px;
+    padding: 10px 15px;
+  }
+  .belt-selector .btn:first-child {
+    border-radius: 15px 0 0 15px;
+  }
+  .belt-selector .btn:last-child {
+    border-radius: 0 15px 15px 0;
+  }
+
+  input[type="text"] {
+    width: calc(100% - 20px);
+    margin-top: 10px;
+  }
+
+  #checklist-container {
+    max-height: 25vh;
+  }
+
+  .check-item {
+    padding: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .check-label {
+    font-size: clamp(0.75rem, 0.5rem + 1vw, 1rem);
+    width: 75% !important;
+  }
+  .check-points {
+    width: 15% !important;
+  }
+  .checkbox-div {
+    width: 10% !important;
+  }
+  .checkbox-div input {
+    transform: scale(1.5) !important;
   }
 }

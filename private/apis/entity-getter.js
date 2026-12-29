@@ -41,7 +41,9 @@ const getNinjas = async function (req, res) {
   try {
     const dirName = name.toUpperCase();
     const directories = await getDirectoryList(dirName);
-    const jsonFiles = directories.filter((d) => !d.isDirectory);
+    const jsonFiles = directories.filter(
+      (d) => d.name !== ".gitkeep" && !d.isDirectory,
+    );
 
     const ninjaList = await Promise.all(
       jsonFiles.map(async (file) => {

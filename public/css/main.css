@@ -164,3 +164,31 @@ context-menu button:not(:last-child) {
 context-menu button:hover {
   background: #c3d3ff;
 }
+
+/* Responsive UI */
+@media (max-width: 1024px) {
+  .btn-main {
+    max-width: 30%;
+  }
+  .btn-main:not([noscaling]) {
+    font-size: clamp(0.75rem, 0.5rem + 1vw, 1rem);
+  }
+}
+
+@media (max-width: 768px) {
+  header span {
+    font-size: 20px;
+  }
+
+  section {
+    padding: 20px;
+  }
+
+  .btn-main {
+    max-width: 100%;
+  }
+  .btn-secondary,
+  .btn-main:not([noscaling]) {
+    font-size: clamp(0.75rem, 0.5rem + 1vw, 1rem);
+  }
+}
